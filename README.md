@@ -37,7 +37,7 @@ The phone and desktop heads are still there: `src/WeatherTwentyOne` targets `net
    the Windows, Android and Apple hosts and returned `null` elsewhere, which threw on the first page. It now
    falls back to `IPlatformApplication.Current?.Services` and `GetService` is null-safe. The tray icon and
    notifications stay Windows/macOS-only, as in the original.
-5. **`src/WeatherTwentyOne.Web/`** (new) — an empty ASP.NET Core project with the `AppMare.Mauneo` package and
+5. **`src/WeatherTwentyOne.Web/`** (new) — an empty ASP.NET Core project with the `AppMare.Mauneo.Maui` package and
    one line in `Program.cs`:
 
    ```csharp
