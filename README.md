@@ -3,14 +3,14 @@
 [Weather '21](https://github.com/dotnet/maui-samples/tree/main/10.0/Apps/WeatherTwentyOne) is the .NET MAUI
 sample from Microsoft that shows a responsive UI adapting to desktop and mobile (MIT). This repository is the
 same app, moved to **.NET 11 / .NET MAUI 11.0.0**, with one extra project that serves it as a website through
-[Mauneo](https://mauneo.appmare.com). The Shell, pages, widgets, styles and view models are untouched: the
+[Mauneo](https://mauneo.com). The Shell, pages, widgets, styles and view models are untouched: the
 browser gets real HTML rendered on the server, and every tap runs the app's own C#.
 
 | Home (desktop width) | Favorites | Phone width |
 | --- | --- | --- |
 | ![Home](docs/weather-home.png) | ![Favorites](docs/weather-favorites.png) | ![Phone](docs/weather-phone.png) |
 
-**Try it live:** https://live.mauiweb.appmare.com/weather (also in the [Mauneo live gallery](https://mauneo.appmare.com/gallery.html)'s Samples section).
+**Try it live:** https://live.mauiweb.appmare.com/weather (also in the [Mauneo live gallery](https://mauneo.com/gallery.html)'s Samples section).
 
 ## Run it
 
@@ -21,7 +21,7 @@ dotnet run --project src/WeatherTwentyOne.Web
 ```
 
 Open <http://localhost:5323>. Mauneo is free on localhost, `.local`, `.test` and private hosts; a public
-domain needs a licence (see the [pricing](https://mauneo.appmare.com)).
+domain needs a licence (see the [pricing](https://mauneo.com)).
 
 The phone and desktop heads are still there: `src/WeatherTwentyOne` targets `net11.0-android`, `net11.0-ios`,
 `net11.0-maccatalyst` (and Windows on Windows) as before.
