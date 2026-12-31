@@ -11,7 +11,7 @@ public partial class App : Application
         //App.Current.UserAppTheme = AppTheme.Dark;
 
         if (DeviceInfo.Idiom == DeviceIdiom.Phone)
-            Shell.Current.CurrentItem = PhoneTabs;
+            ((Shell)MainPage).CurrentItem = PhoneTabs; // Shell.Current is null until the window exists
 
         //Routing.RegisterRoute(nameof(SettingsPage), typeof(SettingsPage));
     }
